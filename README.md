@@ -198,4 +198,4 @@ This repository serves as the official landing page for Cyberduck. The software 
 **Get the most recent version of Cyberduck today!**
 
 ---
-**Last updated:** 2026-12-06 19:33:06 UTC
+**Last updated:** 2026-12-07 01:30:34 UTC
